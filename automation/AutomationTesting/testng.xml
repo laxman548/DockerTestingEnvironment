@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Docker Testing">
+
+    <listeners>
+        <listener class-name="com.docker.testing.listeners.TestListener"/>
+    </listeners>
+
+    <test name="Google Test">
+        <classes>
+    <class name="com.docker.testing.tests.DockerMartTest"/>
+</classes>
+    </test>
+
+</suite>
