@@ -179,8 +179,8 @@ BUILD SUCCESS
 
 ## Team Members
 
-- Laxman K – Docker Deployment, Selenium Automation, Maven, GitHub
-- Team Member – Project Architecture, Docker Operations, Documentation
+- Kummari Laxmanna – Docker Deployment, Selenium Automation, Maven, GitHub
+- Mutholla Likhith Sai – Project Architecture, Docker Operations, Documentation
 
 ---
 
