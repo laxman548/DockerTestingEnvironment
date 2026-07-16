@@ -1,34 +1,39 @@
-# 🚀 Docker-Based Testing Environment
+# Docker-Based Testing Environment
 
-A DevOps project that demonstrates website deployment using **Docker** and **Nginx**, followed by automated testing using **Selenium WebDriver**, **Java**, **Maven**, and **TestNG**.
+## Project Overview
 
----
-
-## 📌 Project Objective
-
-The objective of this project is to create a Docker-based testing environment where a website is deployed inside a Docker container and automatically tested using Selenium.
-
-This project demonstrates the integration of Docker, Selenium, Maven, TestNG, and GitHub as part of a simple DevOps workflow.
+This project demonstrates the deployment of a website using Docker and Nginx, followed by automated testing using Selenium WebDriver, Java, Maven, and TestNG. The project provides a simple DevOps workflow by combining containerization, automated testing, and version control.
 
 ---
 
-# 🛠️ Technologies Used
+## Objective
 
-| Technology | Purpose |
-|------------|---------|
-| Docker | Containerization |
-| Nginx | Web Server |
-| Selenium WebDriver | Browser Automation |
-| Java | Automation Programming |
-| Maven | Build & Dependency Management |
-| TestNG | Test Execution Framework |
-| Git | Version Control |
-| GitHub | Project Repository |
-| VS Code | Development Environment |
+The main objective of this project is to:
+
+- Deploy a website inside a Docker container.
+- Host the website using Nginx.
+- Perform automated testing using Selenium.
+- Manage dependencies using Maven.
+- Execute test cases using TestNG.
+- Maintain source code using GitHub.
 
 ---
 
-# 📁 Project Structure
+## Technologies Used
+
+- Docker
+- Nginx
+- Selenium WebDriver
+- Java
+- Maven
+- TestNG
+- Git
+- GitHub
+- Visual Studio Code
+
+---
+
+## Project Structure
 
 ```text
 DockerTestingEnvironment
@@ -38,92 +43,80 @@ DockerTestingEnvironment
 │   ├── index.html
 │   ├── css
 │   ├── js
-│   └── images
 │
 └── automation
     └── AutomationTesting
         ├── src
         ├── pom.xml
-        ├── testng.xml
-        └── target
+        └── testng.xml
 ```
 
 ---
 
-# ⚙️ Project Workflow
+## Project Workflow
 
-```text
+```
 Website Source Code
-        │
-        ▼
+        ↓
 Dockerfile
-        │
-        ▼
+        ↓
 Docker Image
-        │
-        ▼
+        ↓
 Docker Container
-        │
-        ▼
+        ↓
 Nginx Web Server
-        │
-        ▼
+        ↓
 Website Running
-        │
-        ▼
+        ↓
 Selenium Automation
-        │
-        ▼
-TestNG Execution
-        │
-        ▼
-Maven Build
-        │
-        ▼
+        ↓
+TestNG
+        ↓
+Maven
+        ↓
 BUILD SUCCESS
 ```
 
 ---
 
-# ✨ Features
+## Features
 
-- Website deployment using Docker
-- Nginx web server configuration
-- Selenium automated testing
-- Maven dependency management
-- TestNG test execution
-- GitHub version control
-- Docker container management
+- Website deployment using Docker.
+- Website hosting using Nginx.
+- Automated testing using Selenium.
+- Dependency management using Maven.
+- Test execution using TestNG.
+- Version control using GitHub.
 
 ---
 
-# 🐳 Docker Commands
+## Docker Commands
 
-## Build Docker Image
+Build Docker Image
 
 ```bash
 docker build -t dockermart-website .
 ```
 
-## View Docker Images
+View Docker Images
 
 ```bash
 docker images
 ```
 
-## Start Website Container
+Start Website Container
 
 ```bash
 docker start dockermart
 ```
 
-## Start Selenium Container
+Start Selenium Container
 
 ```bash
 docker start selenium
 ```
 
-## View Running Containers
+View Running Containers
 
 ```bash
 docker ps
@@ -131,144 +124,80 @@ docker ps
 
 ---
 
-# 🌐 Running the Website
+## Running the Website
 
 Open the browser and access:
 
-```text
+```
 http://localhost:8081
 ```
 
-The website is served through the Docker container using Nginx.
-
 ---
 
-# 🤖 Running Selenium Automation
+## Running the Automation Tests
 
-Navigate to the automation project.
+Navigate to the automation project:
 
 ```bash
 cd automation/AutomationTesting
 ```
 
-Execute the tests.
+Execute the test:
 
 ```bash
 mvn clean test
 ```
 
-Expected Result:
+Expected Output:
 
-```text
+```
 BUILD SUCCESS
 ```
 
 ---
 
-# 📊 Project Output
+## Project Output
 
 - Docker image created successfully.
-- Website deployed using Docker and Nginx.
-- Website accessible at:
-
-```
-http://localhost:8081
-```
-
-- Selenium automatically validates the website.
-- Maven displays **BUILD SUCCESS** after successful execution.
-- Source code managed using GitHub.
+- Website deployed inside a Docker container.
+- Website accessible at **http://localhost:8081**.
+- Selenium automation executed successfully.
+- Maven displays **BUILD SUCCESS**.
+- Project stored in GitHub for version control.
 
 ---
 
-# 📸 Project Screenshots
+## Future Scope
 
-> *(You can add screenshots later.)*
-
-### 📁 Project Folder Structure
-
-_Add Screenshot_
-
----
-
-### 🐳 Docker Image (`docker images`)
-
-_Add Screenshot_
+- Integrate Jenkins for CI/CD.
+- Use Docker Compose for multi-container deployment.
+- Deploy the application on cloud platforms such as AWS or Azure.
+- Implement Kubernetes for container orchestration.
+- Add more Selenium test cases for complete application testing.
 
 ---
 
-### 📦 Running Containers (`docker ps`)
+## Team Members
 
-_Add Screenshot_
-
----
-
-### 🌐 Website Running
-
-_Add Screenshot_
+- Laxman K – Docker Deployment, Selenium Automation, Maven, GitHub
+- Team Member – Project Architecture, Docker Operations, Documentation
 
 ---
 
-### 🤖 Selenium Test Execution
+## Learning Outcomes
 
-_Add Screenshot_
+Through this project, we learned:
 
----
-
-### ✅ BUILD SUCCESS
-
-_Add Screenshot_
-
----
-
-### 💻 GitHub Repository
-
-_Add Screenshot_
+- Docker containerization
+- Website deployment using Nginx
+- Selenium automation
+- Maven build management
+- TestNG framework
+- Git and GitHub collaboration
+- Basic DevOps workflow
 
 ---
 
-# 🚀 Future Scope
+## Conclusion
 
-- Jenkins CI/CD Integration
-- Docker Compose
-- Kubernetes Deployment
-- Cloud Deployment (AWS / Azure / GCP)
-- Database Integration
-- Advanced Selenium Test Cases
-- Automated Deployment Pipeline
-
----
-
-# 👨‍💻 Team Members
-
-| Name | Role |
-|------|------|
-| Kummari Laxmanna | Docker Deployment, Selenium Automation, Maven, GitHub |
-|  Mutholla Likhith Sai| Project Architecture, Docker Operations, Documentation |
-
----
-
-# 📚 Learning Outcomes
-
-Through this project we learned:
-
-- Docker Containerization
-- Website Deployment
-- Nginx Configuration
-- Selenium Automation
-- Maven Build Management
-- TestNG Framework
-- Git & GitHub Collaboration
-- Basic DevOps Workflow
-
----
-
-# 🎯 Conclusion
-
-This project successfully demonstrates how Docker can be used to deploy a web application and how Selenium can automate testing of the deployed application.
-
-The integration of Docker, Nginx, Selenium, Maven, TestNG, and GitHub provides a simple and effective DevOps workflow that ensures consistent deployment, automated validation, and efficient collaboration.
-
----
-
-## ⭐ Thank You
+This project demonstrates how Docker can be used to deploy a web application and how Selenium can automate the testing of the deployed application. It provides a simple DevOps workflow by integrating Docker, Nginx, Selenium, Maven, TestNG, and GitHub.
